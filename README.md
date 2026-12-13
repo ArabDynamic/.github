@@ -1,1 +1,1 @@
-[Arab Dynamic · الملف التعريفي](profile/README.md) · [SVG](assets/arab-dynamic.svg) · [PNG](assets/arab-dynamic.png)
+[Arab Dynamic profile](profile/README.md) · [SVG logo](assets/arab-dynamic.svg) · [PNG logo](assets/arab-dynamic.png)
