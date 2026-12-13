@@ -1,5 +1,5 @@
 <div align="center">
-  <a href="https://arabdynamic.com/"><img src="https://raw.githubusercontent.com/ArabDynamic/.github/main/assets/arab-dynamic.png" alt="Arab Dynamic" width="84"></a>
+  <a href="https://arabdynamic.com/"><img src="https://raw.githubusercontent.com/ArabDynamic/.github/75419eb3da29857830ed2177140b84c4474c1e63/assets/arab-dynamic.png" alt="Arab Dynamic" width="84"></a>
   <h1>Arab Dynamic · عرب ديناميك</h1>
   <p dir="rtl"><strong>استوديو هندسة برمجية في الرياض</strong></p>
   <p>Software engineering studio in Riyadh, Saudi Arabia</p>
