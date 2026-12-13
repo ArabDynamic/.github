@@ -1,13 +1,24 @@
 <div align="center">
-  <img src="https://raw.githubusercontent.com/ArabDynamic/.github/main/assets/arab-dynamic.png" alt="Arab Dynamic" width="84">
-  <h1>Arab Dynamic</h1>
-  <p dir="rtl"><strong>تطبيقات ماك للعربية والإنجليزية</strong></p>
-  <p>Native Mac apps for Arabic and English</p>
+  <a href="https://arabdynamic.com/"><img src="https://raw.githubusercontent.com/ArabDynamic/.github/main/assets/arab-dynamic.png" alt="Arab Dynamic" width="84"></a>
+  <h1>Arab Dynamic · عرب ديناميك</h1>
+  <p dir="rtl"><strong>استوديو هندسة برمجية في الرياض</strong></p>
+  <p>Software engineering studio in Riyadh, Saudi Arabia</p>
+  <p><a href="https://arabdynamic.com/">الموقع الرسمي · Website</a> &nbsp; · &nbsp; <a href="https://arabdynamic.com/services/">خدماتنا · Services</a> &nbsp; · &nbsp; <a href="https://arabdynamic.com/about/">من نحن · About</a></p>
 </div>
 
-<p dir="rtl">كيف يتحرّك المؤشر حين تنتقل من جملة عربية إلى سطر برمجي؟ وأين تظهر ترجمة كلمة حتى يبقى سياقها أمامك؟ من هذه التفاصيل يبدأ عملنا في <strong>Arab Dynamic</strong>. نطوّر أدوات للكتابة والقراءة على ماك، ونختبر اللغتين معًا في الواجهة نفسها.</p>
+<p dir="rtl">نعمل مع الشركات والفرق لتطوير المواقع وأنظمة العمل والتطبيقات وحلول الذكاء الاصطناعي. ننشر هنا مشاريعنا المفتوحة المصدر، ونبدأ بمحرّر ماك لمن يكتبون بالعربية والإنجليزية.</p>
 
-Where should the cursor land when you move from Arabic prose to code? Where can a translation appear while the original sentence stays in view? We build Mac tools around those questions and test both languages together.
+We build websites, business systems, apps and AI tools with companies and their teams. Our open-source work starts with a Mac editor for people who write in Arabic and English.
+
+## SQUIRREL
+
+<p dir="rtl">محرّر مفتوح المصدر للنصوص والشيفرة على أجهزة ماك بمعالجات Apple Silicon. اكتب فقرتين باتجاهين مختلفين في الملف نفسه، وانتقل إلى الشيفرة في تبويب آخر.</p>
+
+A native, open-source editor for Apple Silicon. Mix Arabic and English paragraphs in one file, then switch to a code tab with its own undo history.
+
+[![SQUIRREL · Arabic and English writing on macOS](https://raw.githubusercontent.com/ArabDynamic/SQUIRREL/main/docs/images/arabic.png)](https://github.com/ArabDynamic/SQUIRREL)
+
+[دليل التثبيت](https://github.com/ArabDynamic/SQUIRREL/blob/main/README.ar.md) · [Project](https://github.com/ArabDynamic/SQUIRREL) · [Download the beta · تنزيل النسخة التجريبية](https://github.com/ArabDynamic/SQUIRREL/releases)
 
 ## من أعمال المؤسّس · From the founder
 
